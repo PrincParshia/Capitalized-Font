@@ -1,9 +1,7 @@
 {
-  "pack": {
-    "pack_format": 15,
-    "supported_formats": [15, 88],
-    "min_format": [15, 0],
-    "max_format": [88, 0],
-    "description": "Uniform capitalization across all letters!"
-  }
+    "pack": {
+        "description": "Uniform capitalization across all letters!",
+        "min_format": 84,
+        "max_format": 88
+    }
 }
